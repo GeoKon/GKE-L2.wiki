@@ -1,1 +1,1 @@
-[Using eepClass()](full-URL-of-wiki-page)
+[Using eepClass()](https://github.com/GeoKon/GKE-L2/wiki/Using-eepClass)
